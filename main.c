@@ -22,7 +22,7 @@ int main(void)
         {
             max = data[i];
         }
-        if (data[i] < min)
+        if (data[i] < min)   
         {
             min = data[i];
         }
